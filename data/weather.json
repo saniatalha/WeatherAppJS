@@ -5,32 +5,35 @@
   },
   "weather": [
     {
-      "id": 804,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 6.2,
-    "feels_like": 4.27,
-    "temp_min": 5.49,
-    "temp_max": 6.74,
-    "pressure": 985,
-    "humidity": 97,
-    "sea_level": 985,
-    "grnd_level": 980
+    "temp": 7.22,
+    "feels_like": 5.9,
+    "temp_min": 6.68,
+    "temp_max": 7.92,
+    "pressure": 992,
+    "humidity": 95,
+    "sea_level": 992,
+    "grnd_level": 988
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.57,
-    "deg": 240
+    "speed": 2.06,
+    "deg": 310
+  },
+  "rain": {
+    "1h": 0.67
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1797725785,
+  "dt": 1797751759,
   "sys": {
     "type": 2,
     "id": 9100001,
@@ -42,5 +45,5 @@
   "id": 2650225,
   "name": "Edinburgh",
   "cod": 200,
-  "_last_updated_utc": "2026-12-20T00:21:12.945Z"
+  "_last_updated_utc": "2026-12-20T07:29:52.526Z"
 }
